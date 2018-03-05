@@ -5,4 +5,6 @@ If you don't yet have a TTN account, set one up at [account.thethingsnetwork.org
 
 Once you're logged in, click on 
 
+![TTN applications](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN-applications.jpg)
+
 wie Applikation einrichten, Keys generieren, etc.
