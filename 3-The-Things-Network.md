@@ -50,7 +50,19 @@ To do this, go to your Device page and click on ![Settings](https://github.com/i
 
 Then on the left navigation bar click on "Location"
 
-![Location](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings_leftnav.jpg)
+![Location](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings_location.jpg)
+
+To set the location just move the map to your area and click on the map to set the location of your device.
+Enter the approx altitude below in meters.
+
+Click Save.
+
+## Enter Device Description
+
+To add a longer human readable description of your device go to your Device page and click on ![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg) on the top right.
+
+In the first input field you can enter your device description. This can be especially helpful when many devices are linked to one application.
+
 
 
 Or if your device is already listed (e.g. because the application owner has already created a device record for you) you can click on your device to see or edit its settings.
