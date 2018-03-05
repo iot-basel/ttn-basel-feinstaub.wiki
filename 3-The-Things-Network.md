@@ -73,10 +73,11 @@ In the first input field you can enter your device description. This can be espe
 
 ## Viewing incoming data
 Once your sensor device is up and running and sending data to the TTN network over LoRaWAN you can see the data packets live in the TTN backend.
-Open your device page and click on Data on the top right.
+Open your device page and click on "Data" on the top right.
 
 ![Data](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_data.jpg)
 
+This page doesn't store any incoming packets, so you have to keep the page open for a while until your device sends another packet to the network. If the packet was successfully received it will show up here just a few seconds after your device sent the LoRa data packet.
 
 ...
 ...
