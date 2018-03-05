@@ -47,11 +47,10 @@ Skip this field
 ## Set Your Device Location (Optional)
 
 If you like you can tell the TTN application where your device is or will be located as well as its altitude.
-To do this, go to your Device page and click on
+To do this, go to your Device page and click on "Settings" on the top right.
 
 ![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg)
 
-on the top right.
 
 Then on the left navigation bar click on "Location"
 
@@ -64,9 +63,10 @@ Click Save.
 
 ## Enter Device Description
 
-To add a longer human readable description of your device go to your Device page and click on
+To add a longer human readable description of your device go to your Device page and click on "Settings" on the top right.
 
-![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg) on the top right.
+![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg) 
+
 
 In the first input field you can enter your device description. This can be especially helpful when many devices are linked to one application.
 
