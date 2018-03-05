@@ -1,4 +1,4 @@
-Here's a list of all the components you'll need (with links to the Ali Express store as an example):
+Here's a list of all the components you'll need:
 
 * [NodeMCU ESP8266, CPU/WLAN](https://de.aliexpress.com/w/wholesale-nodemcu-v3-esp8266-ch340.html?spm=2114.010208.0.0.2zt6Ca&initiative_id=SB_20170101021508&site=deu&groupsort=1&SortType=price_asc&g=y&SearchText=nodemcu+v3+esp8266+ch340)
 
