@@ -22,7 +22,6 @@ First navigate to the Tab "Devices".
 
 ![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
 
-## Register New Device
 If your device is not yet listed, you can add a new device by clicking on "Register Device"
 
 ![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg)
