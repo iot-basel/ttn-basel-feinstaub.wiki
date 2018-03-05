@@ -71,6 +71,15 @@ To add a longer human readable description of your device go to your Device page
 In the first input field you can enter your device description. This can be especially helpful when many devices are linked to one application.
 
 
+## Viewing incoming data
+Once your sensor device is up and running and sending data to the TTN network over LoRaWAN you can see the data packets live in the TTN backend.
+Open your device page and click on Data on the top right.
+
+![Data](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_data.jpg)
+
+
+...
+...
 
 Or if your device is already listed (e.g. because the application owner has already created a device record for you) you can click on your device to see or edit its settings.
 
