@@ -7,13 +7,13 @@ Once you're logged in, click on "Applications"
 
 ![TTN applications](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN-applications.jpg)
 
-It is up to you whether you want to create a separate application for each PM device or bundle multiple devices in one application.
+It is up to you whether you want to create a separate application for each sensor device or bundle multiple devices in one application.
 
-If you want to create your own application for your device, click on "Add application"
+If you want to create a new application, click on "Add application"
 
 ![add application](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_add_application.jpg)
 
-(If you want to add your device to an application that belongs to someone else, you'll have to ask the application owner to add you as a collaborator.)
+(If you want to add your device to an existing application that belongs to someone else, you'll have to ask the application owner to add you as a collaborator.)
 
 Your physical device must be registered as a device in the TTN application.
 First navigate to the Tab "Devices".
