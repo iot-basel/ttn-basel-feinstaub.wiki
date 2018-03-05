@@ -1,28 +1,48 @@
 Here you'll find out how to set up the LoRaWAN backend with [The Things Network](https://www.thethingsnetwork.org/) (TTN) in order to receive and display your data packets that are sent from your PM sensor node. 
 
-# Set up TTN account
+## Setting up a new TTN account
 If you don't yet have a TTN account, register a new account at [account.thethingsnetwork.org/register](https://account.thethingsnetwork.org/register).
 
+## Setting up your TTN application
 Once you're logged in, click on "Applications"
 
 ![TTN applications](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN-applications.jpg)
 
 It is up to you whether you want to create a separate application for each sensor device or bundle multiple devices in one application.
+If you want to add your device to an existing application that belongs to someone else, you'll have to ask the application owner to add you as a collaborator for that application.
 
-If you want to create a new application, click on "Add application"
+To create a new application, click on "Add application"
 
 ![add application](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_add_application.jpg)
 
-(If you want to add your device to an existing application that belongs to someone else, you'll have to ask the application owner to add you as a collaborator.)
+## Adding your Device to the TTN application
+Your sensor device must be registered as a device in a TTN application.
 
-Your physical device must be registered as a device in the TTN application.
 First navigate to the Tab "Devices".
 
 ![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
 
+## Register New Device
 If your device is not yet listed, you can add a new device by clicking on "Register Device"
 
 ![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg)
+
+### Device ID
+Enter a device ID without spaces, e.g. "Feinstaubsensor John"
+
+### Device EUI
+For the time being click on the button
+![Generate Key](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_random.jpg)
+to have TTN generate a key for you. You can change this key afterwards.
+
+### App Key
+Leave this field as is (will be generated)
+
+### App EUI
+Skip this field
+
+
+Or if your device is already listed (e.g. because the application owner has already created a device record for you) you can click on your device to see or edit its settings.
 
 
 
