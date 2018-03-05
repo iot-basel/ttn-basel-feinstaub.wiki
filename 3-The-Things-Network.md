@@ -65,8 +65,8 @@ Click Save.
 ## Enter Device Description
 
 To add a longer human readable description of your device go to your Device page and click on
-![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg)
-on the top right.
+
+![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg) on the top right.
 
 In the first input field you can enter your device description. This can be especially helpful when many devices are linked to one application.
 
