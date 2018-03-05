@@ -36,12 +36,12 @@ If you don't currently have your Device EUI at hand, just click on the button
 to have TTN generate a key for you. You can change this key at a later time.
 
 ### App Key
-Leave this field as is (will be generated)
+Skip this field (will be generated)
 
 ### App EUI
 Skip this field
 
-=> Click on Register
+=> Click on "Register"
 
 
 ## Set Your Device Location (Optional)
