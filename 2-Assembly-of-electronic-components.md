@@ -1,16 +1,47 @@
-Anschluss SDS011
-Pins sind von RECHTS nach LINKS nummeriert, beim Verbinden darauf achten, das die Kabel wirklich auf den Pins stecken, da die meisten Dupont-Kabel auch „neben“ die Pins passen
-SDS011 Pin 1 -> Pin D1 / GPIO5
-SDS011 Pin 2 -> Pin D2 / GPIO4
-SDS011 Pin 3 -> GND
-SDS011 Pin 4 -> unused
-SDS011 Pin 5 -> VU (NodeMCU v3) / VIN (NodeMCU v1,v2)
-SDS011 Pin 6 -> unused
-SDS011 Pin 7 -> unused
-
-Anschluss des DHT22
-Pins sind von LINKS nach RECHTS nummeriert, Vorderseite ist das „Gitter“
-DHT22 Pin 1 -> Pin 3V3 (3.3V)
-DHT22 Pin 2 -> Pin D7 (GPIO13)
-DHT22 Pin 3 -> unused
-DHT22 Pin 4 -> Pin GND
+* * * *  D O I T  * * *                  Board: ESP32 Dev Module
+ * ESP32  ---->  HOPR-RFM95 modul
+ *  D5    ->    nSS
+ *  D18   ->    SCK
+ *  D19   ->    MISO
+ *  D23   ->    MOSI
+ *  D13   ->    RST
+ *  D12   ->    DIO0
+ *  D14   ->    DIO1
+ *   
+ *        --->  BMP280   (+3V3, GND)
+ *  D21   ->    SDA
+ *  D22   ->    SCL
+ *  
+ *        --->  DHT22    (+3V3, GND)
+ *  D27   ->    Data    
+ *      
+ *            --->  SDS011   (+5, GND)
+ *  D6  Rx2   ->    Tx
+ *  D7  Tx2   ->    Rx    
+ * 
+---------------------------------
+ * * * *  W E M O S  * * *                Board: "WEMOS" WiFi&Bluetooth Battery
+ * ESP32      --->  HOPR-RFM95 modul
+ *  GND       ->    Top Right
+ *  3V3       ->    Bottom Right
+ *  SS/5/LED  ->    nSS
+ *  SCK/18    ->    SCK
+ *  MISO/19   ->    MISO
+ *  MOSI/23   ->    MOSI
+ *  A4/32     ->    RST
+ *  A15/12    ->    DIO0
+ *  A16/14    ->    DIO1
+ *   
+ *           --->  BMP280  (+3V3, GND)
+ *  SDA/21   ->    SDA
+ *  SCL/22   ->    SCL
+ *  
+ *           --->  DHT22   (+3V3, GND)
+ *  A17/27   ->    Data    
+ *      
+ *           --->  SDS011  (+5, GND)
+ *  16       ->    Tx
+ *  17       ->    Rx    
+ * 
+ * 
+ * 
