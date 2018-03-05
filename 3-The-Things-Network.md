@@ -13,5 +13,16 @@ If you want to create your own application for your device, click on "Add applic
 
 ![add application](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_add_application.jpg)
 
+(If you want to add your device to an application that belongs to someone else, you'll have to ask the application owner to add you as a collaborator.)
+
+Your physical device must be registered as a device in the TTN application.
+First navigate to the Tab "Devices".
+
+![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
+
+If your device is not yet listed, you can add a new device by clicking on "Register Device"
+
+![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg)
+
 
 
