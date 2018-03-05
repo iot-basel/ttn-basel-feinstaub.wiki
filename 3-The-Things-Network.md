@@ -40,6 +40,18 @@ Leave this field as is (will be generated)
 ### App EUI
 Skip this field
 
+=> Click on Register
+
+
+## Set Your Device Location (Optional)
+
+If you like you can tell the TTN application where your device is or will be located as well as its altitude.
+To do this, go to your Device page and click on ![Settings](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings.jpg) on the top right.
+
+Then on the left navigation bar click on "Location"
+
+![Location](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_device_settings_leftnav.jpg)
+
 
 Or if your device is already listed (e.g. because the application owner has already created a device record for you) you can click on your device to see or edit its settings.
 
