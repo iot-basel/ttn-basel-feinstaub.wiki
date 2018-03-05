@@ -30,7 +30,7 @@ If your device is not yet listed, you can add a new device by clicking on "Regis
 Enter a device ID without spaces, e.g. "feinstaubsensor-john"
 
 ### Device EUI
-If you know your Device EUI (a key that is hardcoded into the LoraWAN chip), you can enter it here.
+If you know your Device EUI (a serial number that is hardcoded into the LoraWAN radio module), you can enter it here.
 If you don't currently have your Device EUI at hand, just click on the button
 ![Generate Key](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_random.jpg)
 to have TTN generate a key for you. You can change this key at a later time.
