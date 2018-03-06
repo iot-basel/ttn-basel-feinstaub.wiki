@@ -40,9 +40,16 @@ Gebraucht werden:
 
 
 # TTN App registrieren auf TTN
+Gehe auf [https://www.thethingsnetwork.org/](https://www.thethingsnetwork.org/) und melde dich dort an. 
+Klick dann oben rechts auf das Feld mit "Hi NAME" und wähle das Menü "Console".
+
+Gehe dann auf "Applications".
+![Applications]( ttn-basel-feinstaub/wiki/TTN-applications.jpg )
+Dann auf "add Application"
 
 
 # Firmware einspielen (Arduino IDE)
+Die Arduino Software herunterladen & auf dem Computer installieren: https://www.arduino.cc/en/Main/Software
 
 
 
