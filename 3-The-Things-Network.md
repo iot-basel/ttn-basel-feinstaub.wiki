@@ -1,11 +1,15 @@
 Here you'll find out how to set up the LoRaWAN backend with [The Things Network](https://www.thethingsnetwork.org/) (TTN) in order to receive and display your data packets that are sent from your PM sensor node. 
 
-### Table of Contents
+**Table of Contents**
 
-[Setting up a new TTN account](#setting-up-a-new-ttn-account)
-[Setting up your TTN application](#setting-up-your-ttn-application)
-d
-...
+[Setting up a new TTN account](#setting-up-a-new-ttn-account)  
+[Setting up your TTN application](#setting-up-your-ttn-application)  
+[Adding your Device to the TTN application](#adding-your-device-to-the-ttn-application)  
+[Grabbing your keys](#grabbing-your-keys)  
+[Setting Your Device Location (Optional)](#setting-your-device-location-optional)  
+
+?? how to make newline without extra space? => add two spaces at end of line!
+
 
 ## Setting up a new TTN account
 If you don't yet have a TTN account, register a new account at [account.thethingsnetwork.org/register](https://account.thethingsnetwork.org/register).
@@ -51,7 +55,7 @@ Skip this field
 => Click on "Register"
 
 
-## Device Overview
+## Grabbing your Keys
 
 After the device registration you land on the device overview. (If your device was already registered by the application owner just click on your device to end up in the device overview).
 
@@ -70,7 +74,7 @@ Use these helpful buttons to copy the keys for use e.g. in your Arduino sketch:
 
 
 
-## Set Your Device Location (Optional)
+## Setting Your Device Location (Optional)
 
 If you like you can tell the TTN application where your device is or will be located as well as its altitude.
 To do this, go to your Device page and click on "Settings" on the top right.
