@@ -56,6 +56,7 @@ Führen sie das USB Flachkabel nach Innen. Das Kabel ist so konzipiert, dass das
 
 
 # Konfiguration der Messstation bzw. Anmelden bei feinstaub.info
+_(Die Anleitung habe ich so kompellt aus luftdaten.info übernommen ggf. muß man da noch Sachen ändern)_
 Damit der Sensor Teil des Netzwerkes wird, brauchen wir noch einige Angaben.
 
 **Email an [rajko@codefor.de](mailto:rajko@codefor.de) mit den Daten:**
@@ -65,7 +66,9 @@ Damit der Sensor Teil des Netzwerkes wird, brauchen wir noch einige Angaben.
 * deine Emailadresse (wird nicht veröffentlicht)
 * wenn möglich ein Bild, wo der Sensor hängt – wird nicht veröffentlicht
 
-Wer diese Daten lieber verschüsselt übertragen möchte, kann dafür den passenden [PGP-Schlüssel B1B3DC43](https://pgp.mit.edu/pks/lookup?op=get&search=0x11076ACCB1B3DC43) nutzen. Es kann vorkommen, das die EMail mit der Anmeldung als Spam eingestuft wird. Dann kann es etwas länger dauern, bis der Sensor angemeldet wird.
+Wer diese Daten lieber verschüsselt übertragen möchte, kann dafür den passenden [PGP-Schlüssel B1B3DC43](https://pgp.mit.edu/pks/lookup?op=get&search=0x11076ACCB1B3DC43) nutzen. Es kann vorkommen, das die E-Mail mit der Anmeldung als Spam eingestuft wird. Dann kann es etwas länger dauern, bis der Sensor angemeldet wird.
+
+Du erhälst dann von Rajko eine Email zurück mit der Nummer deines Sensors. Dann kannst du auf [maps.luftdaten.info](http://deutschland.maps.luftdaten.info/#6/51.165/10.455) deinen Sensor sehen oder auf [http://feinstaub.rexfue.de/](http://feinstaub.rexfue.de/) deinen Sensor genau beobachten. Das System schickt dir auch eine Nachricht, wenn dein Sensor mehr als 24h nicht in Betrieb war.
 
 
 
