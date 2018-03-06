@@ -36,6 +36,16 @@ Gebraucht werden:
 * **Schlauch**, möglichst nicht transparent, Innen-Durchmesser 6 mm, Länge ca. 20cm (Baumarkt)
 * **Wetterschutz**, [Marley Silent HT Bogen](https://www.bauhaus.info/ht-rohre/marley-ht-bogen/p/13625028) (DN 75 87°). Kann man auch direkt im Baumarkt kaufen, bei größeren Mengen empfiehlt sich Vorbestellung.
 
+# Zusammenbau der Elektronik
+
+
+# TTN App registrieren auf TTN
+
+
+# Firmware einspielen (Arduino IDE)
+
+
+
 
 
 # Messstation fertigstellen
@@ -44,6 +54,23 @@ Gebraucht werden:
 Hängen sie die Meßstation an einer möglichst schattigen und Wettergeschützten Stelle auf. Machen Sie diese so fest, das sie ihrem Nachbarn nicht auf den Kopf fallen kann. Die offenen Enden des Rohres sollten nach unten zeigen. GGf. können sie die Enden mit Netz oder ähnlichem verschliessen, so dass keine Tiere hineinkrabbeln.
 Führen sie das USB Flachkabel nach Innen. Das Kabel ist so konzipiert, dass das Fenster oder die Tür auch schliessen können.
 
+
+# Konfiguration der Messstation bzw. Anmelden bei feinstaub.info
+Damit der Sensor Teil des Netzwerkes wird, brauchen wir noch einige Angaben.
+
+**Email an [rajko@codefor.de](mailto:rajko@codefor.de) mit den Daten:**
+* deine ID des ESP8266 (NodeMCU) –> kommt als Nummer im WLAN (Feinstaubsensor-…) oder auf der Konfigurationsseite oben
+* deine Adresse: Strasse mit Hausnummer, PLZ und Ort –> wir machen daraus deine Koordinaten (werden nur gerundet herausgegeben)
+* die Umgebung der Station – z. B. Höhe über Grund, Strassenseite, hohes Verkehrsaufkommen, freies Feld oder ähnliches
+* deine Emailadresse (wird nicht veröffentlicht)
+* wenn möglich ein Bild, wo der Sensor hängt – wird nicht veröffentlicht
+
+Wer diese Daten lieber verschüsselt übertragen möchte, kann dafür den passenden [PGP-Schlüssel B1B3DC43](https://pgp.mit.edu/pks/lookup?op=get&search=0x11076ACCB1B3DC43) nutzen. Es kann vorkommen, das die EMail mit der Anmeldung als Spam eingestuft wird. Dann kann es etwas länger dauern, bis der Sensor angemeldet wird.
+
+
+
+***
+Ab hier ist die eigentliche Anleitung vorbei, wir haben haben aber noch ein paar gute Hinweise dazu gepackt.
 
 # Verschiedenes
 Dieses Projekt wurde von der [Badenova](https://www.badenova.de/web/index.jsp) im Rahmen ihres Industrienetze 4.0 Vorhabens gefördert.
