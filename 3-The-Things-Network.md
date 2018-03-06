@@ -3,7 +3,6 @@ Here you'll find out how to set up the LoRaWAN backend with [The Things Network]
 ### Table of Contents
 
 [Setting up a new TTN account](#setting-up-a-new-ttn-account)
-
 [Setting up your TTN application](#setting-up-your-ttn-application)
 ...
 
