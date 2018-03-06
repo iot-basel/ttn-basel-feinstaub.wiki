@@ -1,5 +1,9 @@
 Here you'll find out how to set up the LoRaWAN backend with [The Things Network](https://www.thethingsnetwork.org/) (TTN) in order to receive and display your data packets that are sent from your PM sensor node. 
 
+### Table of Contents
+
+[Headers](#headers) 
+
 ## Setting up a new TTN account
 If you don't yet have a TTN account, register a new account at [account.thethingsnetwork.org/register](https://account.thethingsnetwork.org/register).
 
