@@ -21,13 +21,13 @@ Wir haben hier immer auf den chinesischen Versender "AliExpress" verlinkt um die
 
 Gebraucht werden:
 
-* ESP32 board
-* Lora board
-* Lora antenna
-* header???
-* SDS011 Feinstaub Sensor
-* [DHT22, Temperatur & Luftfeuchtigkeits Sensor (optional)](https://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)
-* BME ???
+* [Lolin 32 ESP](de.aliexpress.com/item/LOLIN32-Wifi-Bluetooth-Entwicklung-Bord-Antenne-ESP32-ESP-32-REV1-CH340-CH340G-MicroPython-Micro-USB-Lithium)
+* Lora board - [RFM95](de.aliexpress.com/item/RFM95-RFM95-wireless-transceiver-module-LoRa-spread-spectrum-communication-868MHz-915MHz-SX1276-16-16mm-8000m/), darauf achten die Version für Europa zu bestellen
+* Lora Antenne - Hier gibt es die [billige](https://de.aliexpress.com/item/868MHz-LoRa-Omni-Directional-Antennas-RF1-37-100MM-length-screw-type-IPX18/32809112027.html?spm=a2g0x.search0104.3.44.6a9a1319oaLnj9&ws_ab_test=searchweb0_0,searchweb201602_3_10320_10152_10321_10065_10151_10344_10068_10342_10547_10343_10322_10340_10341_10548_10193_10194_10084_10083_10618_10304_10307_10302_5711211_10180_10313_10059_10184_10534_100031_10319_10103_10627_10626_10624_10623_10622_10186_5722411_10621_10620_5711312,searchweb201603_25,ppcSwitch_5&algo_expid=94db0cd8-9931-40d7-9e32-c1f736e2f965-6&algo_pvid=94db0cd8-9931-40d7-9e32-c1f736e2f965&transAbTest=ae803_3&priceBeautifyAB=0) und die ganz billige Version die man direkt an den RFM95 löten kann oder die Version aus [Deutschland](https://www.soselectronic.de/products/hoperf/a868-ra-sma-1-177819).
+* Für diese braucht man dann auch noch einen [Antennenstecker](https://www.soselectronic.de/products/hoperf/sma-eb-177820) und man kann sich die Löterei einfacher machen wenn man den RFM95 vorher auf einen [Shield](https://www.soselectronic.de/products/hoperf/con-rfm95w-182634) lötet.
+* [SDS011 Feinstaub Sensor](https://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=sds011&CatId=523) - 
+* [DHT22, Temperatur & Luftfeuchtigkeits Sensor (optional)](https://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523) (kann man sich den nicht sparen, wenn man eh schon den BME 280 hat, der auch Temp + Feuchtigkeit misst)
+* [BME 280](https://de.aliexpress.com/item/BME280-Digital-Sensor-Temperature-Humidity-Barometric-Pressure-Sensor-New/32659765502.html) 
 * [Käbelchen](https://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html)
 * [USB Flachband Stromkabel](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach), achten sie auf die Länge, den Anschluß (Mirco USB) und ob das Kabel wirklich flach ist.
 * **USB Ladegerät**. Jedes Handyladegerät mit USB Anschluss und mindestens XXX mA geht. Vielleicht haben Sie noch eines rumliegen. Wenn nicht raten wir zum Einkauf in ihrem lokalen Fachhandel, es ist das einzige Gerät das mit dem Netz verbunden sein muß. 
