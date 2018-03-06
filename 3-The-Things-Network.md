@@ -1,3 +1,8 @@
+P.M. to add newline without extra line-break add two spaces at end of line.
+
+***
+
+
 Here you'll find out how to set up the LoRaWAN backend with [The Things Network](https://www.thethingsnetwork.org/) (TTN) in order to receive and display your data packets that are sent from your PM sensor node. 
 
 **Table of Contents**
@@ -8,7 +13,7 @@ Here you'll find out how to set up the LoRaWAN backend with [The Things Network]
 [Grabbing your keys](#grabbing-your-keys)  
 [Setting Your Device Location (Optional)](#setting-your-device-location-optional)  
 
-?? how to make newline without extra space? => add two spaces at end of line!
+
 
 
 ## Setting up a new TTN account
