@@ -38,24 +38,44 @@ Gebraucht werden:
 
 # Zusammenbau der Elektronik
 
+_(hier machst du dann weiter Lukas:-)_
 
 # TTN App registrieren auf TTN
 Gehe auf [https://www.thethingsnetwork.org/](https://www.thethingsnetwork.org/) und melde dich dort an. 
-Klick dann oben rechts auf das Feld mit "Hi NAME" und wähle das Menü "Console".
+Klick dann oben rechts auf das Feld mit **"Hi NAME"** und wähle das Menü **"Console"**.
 
 Gehe dann auf "Applications".
-![Applications]( ttn-basel-feinstaub/wiki/TTN-applications.jpg )
+
+![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg)
+
 Dann auf "add Application"
+![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg)
+
+Unter **ADD Application** gibst du folgende Daten ein:
+**Application ID** - etwa "SM99_lora_feinstaub_sensor" (am einfachsten die Initatialen des eigenen Namens + eine Nummer
+**Description** - eine Beschreibung
+**Handler registration** - einfach so lassen ttn-handler-eu
+
+Dann unten rechts **"add application"** drücken.
+Wenn es funktioniert kommst du auf eine neue Seite.
+
+Dort unter **"Devices"** auf **"register devices"** klicken.
+
+_(hier machst du dann weiter Lukas:-)_
 
 
 # Firmware einspielen (Arduino IDE)
 Die Arduino Software herunterladen & auf dem Computer installieren: https://www.arduino.cc/en/Main/Software
 
 
+_(hier machst du dann weiter Lukas:-)_
 
 
 
 # Messstation fertigstellen
+
+
+_(hier machst du dann weiter Lukas:-)_
 
 ### Aufhängen
 Hängen sie die Meßstation an einer möglichst schattigen und Wettergeschützten Stelle auf. Machen Sie diese so fest, das sie ihrem Nachbarn nicht auf den Kopf fallen kann. Die offenen Enden des Rohres sollten nach unten zeigen. GGf. können sie die Enden mit Netz oder ähnlichem verschliessen, so dass keine Tiere hineinkrabbeln.
