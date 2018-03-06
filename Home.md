@@ -12,7 +12,7 @@ In unserer Anleitung für einen **LoRa-Feinstaub-Sensor** findest du:
 * TTN App registrieren auf TTN
 * Firmware einspielen (Arduino IDE)
 * Messstation fertigstellen
-* Konfiguration der Messstation bzw. anmelden bei feinstaub.info
+* Konfiguration der Messstation bzw. Anmelden bei feinstaub.info
 * Verschiedenes
 * Fragen und Anregungen
 
@@ -28,8 +28,8 @@ Gebraucht werden:
 * SDS011 Feinstaub Sensor
 * [DHT22, Temperatur & Luftfeuchtigkeits Sensor (optional)](https://de.aliexpress.com/wholesale?site=deu&SortType=price_asc&shipCountry=de&SearchText=dht22&CatId=523)
 * BME ???
-* Jumper wires
-* USB Flachband Stromkabel
+* [Käbelchen](https://de.aliexpress.com/item/Free-Shipping-80pcs-dupont-cable-jumper-wire-dupont-line-female-to-female-dupont-line-20cm-1P/701588771.html)
+* [USB Flachband Stromkabel](https://de.aliexpress.com/wholesale?catId=0&initiative_id=SB_20160828005508&SearchText=micro+usb+kabel+flach), achten sie auf die Länge, den Anschluß (Mirco USB) und ob das Kabel wirklich flach ist.
 * **USB Ladegerät**. Jedes Handyladegerät mit USB Anschluss und mindestens XXX mA geht. Vielleicht haben Sie noch eines rumliegen. Wenn nicht raten wir zum Einkauf in ihrem lokalen Fachhandel, es ist das einzige Gerät das mit dem Netz verbunden sein muß. 
 * Kabelbinder
 * **Schlauch**, möglichst nicht transparent, Innen-Durchmesser 6 mm, Länge ca. 20cm (Baumarkt)
@@ -37,8 +37,16 @@ Gebraucht werden:
 
 
 
+# Messstation fertigstellen
+
+### Aufhängen
+Hängen sie die Meßstation an einer möglichst schattigen und Wettergeschützten Stelle auf. Machen Sie diese so fest, das sie ihrem Nachbarn nicht auf den Kopf fallen kann. Die offenen Enden des Rohres sollten nach unten zeigen. GGf. können sie die Enden mit Netz oder ähnlichem verschliessen, so dass keine Tiere hineinkrabbeln.
+Führen sie das USB Flachkabel nach Innen. Das Kabel ist so konzipiert, dass das Fenster oder die Tür auch schliessen können.
+
+
 # Verschiedenes
 Dieses Projekt wurde von der [Badenova](https://www.badenova.de/web/index.jsp) im Rahmen ihres Industrienetze 4.0 Vorhabens gefördert.
+**Betrieb auf eigene Verwantwortung. Es handelt sich um ein Versuch- und Bastelgerät für Experten und kein Konsumentengerät.**
 Diese Dokumentation wurde von Lukas Haas und Sebastian Müller erstellt.
 
 * in Lörrach hat ein Schüler über 10 Solar-Lora-Feinstaub-Sensoren [gebaut und aufgehängt](http://62.75.244.140:4096/data/).
