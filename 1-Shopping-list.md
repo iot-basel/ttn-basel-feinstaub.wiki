@@ -20,4 +20,4 @@ Here's a list of all the components you'll need:
 
 * Plastic Tube: diameter 6 mm, length ca. 20cm (hardware store)
 
-* 2 angled plastic Plumbing pipes (z.B. [HT-Rohr Hornbach](https://www.hornbach.ch/shop/HT-Bogen-DN-40-15-Grad/209825/artikel.html) )
+* 2 short angled PVC plumbing pipes (z.B. [HT-Rohr Hornbach](https://www.hornbach.ch/shop/HT-Bogen-DN-40-15-Grad/209825/artikel.html) )
