@@ -11,13 +11,13 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
  * GND   ->    GND
  * 3V3   ->    3V3
 
-### BMP280
+### Anschluss BMP280
  *  D21   ->    SDA
  *  D22   ->    SCL
  * GND   ->    GND
  * 3V3   ->    3V3
 
-### RFM95
+### Anschluss RFM95
  * D13   ->    RST
  * D5    ->    nSS
  * D18   ->    SCK
