@@ -130,15 +130,11 @@ Kopiere nun den Code von Urs:
 [particulate_matter_ESP32-DOIT_SDS011_BME280_DHT22_OTAA.ino](https://github.com/urs8000/particulate-matter_ESP32_SDS011_BME280_DHT22/blob/d78dbddb301234c87b0af3198f2cb772874cb64d/particulate_matter_ESP32-DOIT_SDS011_BME280_DHT22_OTAA.ino)
 
 
-Erzeuge im Verzeichnis, wo du den Code abspeicherst ein h-File (z.B. otaa.h) und kopiere aus dem Code von Urs die folgende Stelle für die OTAA Aktivierung.
+Erzeuge im Verzeichnis, wo du den Code abspeicherst ein h-File (z.B. otaa.h) und kopiere aus dem Code von Urs die Stelle für die OTAA Aktivierung (u.a. sind die drei Keys APPEUI, DEVEUI und APPKEY enthalten)
 
-`static const u1_t PROGMEM APPEUI[8]={ 0x00, 0x00, 0x00, 0x00, 0x00, 0xD5, 0xB3, 0x70};   
-void os_getArtEui (u1_t* buf) { memcpy_P(buf, APPEUI, 8);}   
-static const u1_t PROGMEM DEVEUI[8]= {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};   
-void os_getDevEui (u1_t* buf) { memcpy_P(buf, DEVEUI, 8);} `
-
-`static const u1_t PROGMEM APPKEY[16] = { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };
-void os_getDevKey (u1_t* buf) {  memcpy_P(buf, APPKEY, 16);}`
+`static const u1_t PROGMEM APPEUI[8]={ 0x00, 0x00, 0x00, 0x00, 0x00, 0xD5, 0xB3, 0x70};`
+`static const u1_t PROGMEM DEVEUI[8]= {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};`  
+`static const u1_t PROGMEM APPKEY[16] = { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };`
 
 Ersetze die entsprechenden Keys mit den vorhin kopierten Keys aus deinen Geräteinformationen aus der TTN Console. **Achtung: **APPEUI und DEVEUI sind im little-endian Format. Die Bytes müssen also umgedreht werden (vorne ist hinten).
 
