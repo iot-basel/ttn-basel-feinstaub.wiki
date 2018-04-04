@@ -6,8 +6,8 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
 ![Wiring Diagram](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/e0f9617e8a64b271d46f6771c5f7e5fec5e4217e/wiki/Pinout.png)
 
 ### Anschluss SDS011
- * D6    ->    Tx
- * D7    ->    Rx
+ * D16   ->    TX
+ * D17   ->    RX
  * GND   ->    GND
  * 3V3   ->    3V3
 
