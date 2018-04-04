@@ -18,11 +18,11 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
  * 3V3   ->    3V3
 
 ### RFM95
+ * D13   ->    RST
  * D5    ->    nSS
  * D18   ->    SCK
- * D19   ->    MISO
  * D23   ->    MOSI
- * D13   ->    RST
+ * D19   ->    MISO
  * D12   ->    DIO0
  * D14   ->    DIO1
  * D27   ->    DIO2
