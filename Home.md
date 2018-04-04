@@ -132,9 +132,10 @@ Kopiere nun den Code von Urs:
 
 Erzeuge im Verzeichnis, wo du den Code abspeicherst ein h-File (z.B. otaa.h) und kopiere aus dem Code von Urs die folgende Stelle für die OTAA Aktivierung.
 
-`// This EUI must be in little-endian format, so least-significant-byte`
-`// first. When copying an EUI from ttnctl output, this means to reverse`
-`// the bytes. For TTN issued EUIs the last bytes should be 0xD5, 0xB3, 0x70.`
+`// This EUI must be in little-endian format, so least-significant-byte
+// first. When copying an EUI from ttnctl output, this means to reverse
+// the bytes. For TTN issued EUIs the last bytes should be 0xD5, 0xB3, 0x70.`
+
 `static const u1_t PROGMEM APPEUI[8]={ 0x00, 0x00, 0x00, 0x00, 0x00, 0xD5, 0xB3, 0x70 };`
 `void os_getArtEui (u1_t* buf) { memcpy_P(buf, APPEUI, 8);}`
 `// This should also be in little endian format, see above.`
