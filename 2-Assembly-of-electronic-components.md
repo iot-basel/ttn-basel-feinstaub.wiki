@@ -1,3 +1,5 @@
+![Wiring Diagram](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/e0f9617e8a64b271d46f6771c5f7e5fec5e4217e/wiki/Pinout.png)
+
 * * * *  D O I T  * * *                  Board: ESP32 Dev Module
  * ESP32  ---->  HOPR-RFM95 modul
  *  D5    ->    nSS
