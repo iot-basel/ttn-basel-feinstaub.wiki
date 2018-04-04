@@ -80,10 +80,8 @@ Gehe dann auf "Applications".
 
 ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg)
 
-Dann auf "add Application"
-![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg)
-
-Gebe nun folgende folgende Anwendungsdaten ein:
+Klicke auf ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg) und gebe folgende 
+ Anwendungsdaten ein:
 * Application ID - z.B. feinstaub-freiburg (der Name ist gleichzeitig die Anwendungs ID und muss daher einmalig sein)
 * Description - irgend eine Beschreibung
 * Handler registration - einfach so lassen (ttn-handler-eu)
@@ -96,8 +94,7 @@ Im Tab **"Devices"** auf **"register devices"** klicken.
 
 ![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
 
-Klicke auf "Register Device" und geb die folgenden Gerätedaten ein:
-![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg)
+Klicke auf ![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg) und gebe die folgenden Gerätedaten ein:
 * Device ID - Deine Geräte ID (ohne Abstände), z.B. "feinstaubsensor-hans-muster"
 * Device EUI - Falls du die Device EUI kennst, kannst du sie hier eingeben. Für das Feinstaubsensorbasteln erzeugen wir diese hier zufällig und hinterlegen sie später in der Anwendung, die auf den Lolin32 drauf kommt. Klicke also auf den Button
 ![Generate Key](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_random.jpg)
