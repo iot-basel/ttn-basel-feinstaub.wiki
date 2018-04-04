@@ -152,8 +152,7 @@ Führen sie das USB Flachkabel nach Innen. Das Kabel ist so konzipiert, dass das
 
 
 # Konfiguration der Messstation bzw. Anmelden bei feinstaub.info
-_(Die Anleitung habe ich so kompellt aus luftdaten.info übernommen ggf. muß man da noch Sachen ändern)_
-Damit der Sensor Teil des Netzwerkes wird, brauchen wir noch einige Angaben.
+Damit der Sensor Teil des Netzwerkes wird, brauchen die Luftdaten.info Leute noch einige Angaben.
 
 **Email an [rajko@codefor.de](mailto:rajko@codefor.de) mit den Daten:**
 * deine Device EUI aus der TTN Anwendung (Hinweis: Die NodeRED Anwendung fügt das Präambel 'fr-' hinzu). Beispiel: fr-00ED51071ACFE321
