@@ -136,7 +136,7 @@ Erzeuge im Verzeichnis, wo du den Code abspeicherst ein h-File (z.B. otaa.h) und
 `static const u1_t PROGMEM DEVEUI[8]= {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};`  
 `static const u1_t PROGMEM APPKEY[16] = { 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00 };`
 
-Ersetze die entsprechenden Keys mit den vorhin kopierten Keys aus deinen Geräteinformationen aus der TTN Console. **Achtung: **APPEUI und DEVEUI sind im little-endian Format. Die Bytes müssen also umgedreht werden (vorne ist hinten).
+Ersetze die entsprechenden Keys mit den vorhin kopierten Keys aus deinen Geräteinformationen aus der TTN Console. **Achtung: ** APPEUI und DEVEUI sind im little-endian Format. Die Bytes müssen also umgedreht werden (vorne ist hinten).
 
 Im Code von Urs ist sehr viel dokumentiert. Achte darauf, dass die korrekten Eigenschaften auskommentiert bzw. kommentiert sind, bevor du den Code für die Architektur des Lolin32 kompilierst.
 
