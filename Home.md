@@ -83,17 +83,36 @@ Gehe dann auf "Applications".
 Dann auf "add Application"
 ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg)
 
-Unter **ADD Application** gibst du folgende Daten ein:
-**Application ID** - etwa "SM99_lora_feinstaub_sensor" (am einfachsten die Initatialen des eigenen Namens + eine Nummer
-**Description** - eine Beschreibung
-**Handler registration** - einfach so lassen ttn-handler-eu
+Gebe nun folgende folgende Anwendungsdaten ein:
+* Application ID - z.B. feinstaub-freiburg (der Name ist gleichzeitig die Anwendungs ID und muss daher einmalig sein)
+* Description - irgend eine Beschreibung
+* Handler registration - einfach so lassen (ttn-handler-eu)
 
 Dann unten rechts **"add application"** drücken.
 Wenn es funktioniert kommst du auf eine neue Seite.
 
-Dort unter **"Devices"** auf **"register devices"** klicken.
+### Sensor hinzufügen
+Im Tab **"Devices"** auf **"register devices"** klicken.
 
-_(hier machst du dann weiter Lukas:-)_
+![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
+
+Klicke auf "Register Device" und geb die folgenden Gerätedaten ein:
+![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg)
+* Device ID - Deine Geräte ID (ohne Abstände), z.B. "feinstaubsensor-hans-muster"
+* Device EUI - Falls du die Device EUI kennst, kannst du sie hier eingeben. Für das Feinstaubsensorbasteln erzeugen wir diese hier zufällig und hinterlegen sie später in der Anwendung, die auf den Lolin32 drauf kommt. Klicke also auf den Button
+![Generate Key](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_random.jpg)
+, damit TTN für dich die Device EUI generiert.
+* App Key - kannst du überspringen (wird automatisch generiert)
+* App EUI - kannst du überspringen (wird automatisch generiert)
+
+=> Klicke nun auf "Register"
+
+### Schlüssel kopieren
+Nun benötigen wir die folgenden Schlüssel, um mittels Over The Air Activation (OTAA) später mit dem TTN Netzwerk kommunizieren zu können:
+* Device EUI
+* Application EUI
+* App Key
+Diese Schlüssel müssen im Quellcode an der entsprechenden Stelle eingefügt werden (siehe weiter unten).
 
 
 # Firmware einspielen (Arduino IDE)
