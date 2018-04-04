@@ -156,7 +156,7 @@ _(Die Anleitung habe ich so kompellt aus luftdaten.info übernommen ggf. muß ma
 Damit der Sensor Teil des Netzwerkes wird, brauchen wir noch einige Angaben.
 
 **Email an [rajko@codefor.de](mailto:rajko@codefor.de) mit den Daten:**
-* deine ID des ESP8266 (NodeMCU) –> kommt als Nummer im WLAN (Feinstaubsensor-…) oder auf der Konfigurationsseite oben
+* deine Device EUI aus der TTN Anwendung (Hinweis: Die NodeRED Anwendung fügt das Präambel 'fr-' hinzu). Beispiel: fr-00ED51071ACFE321
 * deine Adresse: Strasse mit Hausnummer, PLZ und Ort –> wir machen daraus deine Koordinaten (werden nur gerundet herausgegeben)
 * die Umgebung der Station – z. B. Höhe über Grund, Strassenseite, hohes Verkehrsaufkommen, freies Feld oder ähnliches
 * deine Emailadresse (wird nicht veröffentlicht)
