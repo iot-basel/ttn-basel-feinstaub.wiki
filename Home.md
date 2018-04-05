@@ -45,7 +45,7 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
 * Temperatur/Feuchtigkeit/Drucksensor BMP280
 * LoRaWAN Modul RFM95
 
-![Wiring Diagram](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/e0f9617e8a64b271d46f6771c5f7e5fec5e4217e/wiki/Pinout.png)
+![Wiring Diagram](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/Wiring%20Diagram.png)
 
 ### Anschluss SDS011
  * D16   ->    TX
