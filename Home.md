@@ -80,18 +80,21 @@ Klick dann oben rechts auf das Feld mit **"Hi NAME"** und wähle das Menü **"Co
 Natürlich kannst du auch eine eigene Anwendung erstellen und darin deine Sensoren verwalten. Beachte, dass du dann auch die Weiterleitung der Daten vom Backend des TTN Servers an den Luftdaten.info Server selber organisieren musst. Dazu existiert bereits ein NodeRED Flow im GitHub, den du auf deinem eigenen Server laufen lassen kannst.
 
 ### Applikation hinzufügen (optional)
+Wenn du in Freiburg bist, brauchst du das nicht, dann gehe direkt zu *Sensor hinzufügen*.
 Gehe dann auf "Applications".
 
 ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg)
 
 Klicke auf ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN_add_application.jpg) und gebe folgende 
  Anwendungsdaten ein:
-* Application ID - z.B. feinstaub-freiburg (der Name ist gleichzeitig die Anwendungs ID und muss daher einmalig sein)
+* Application ID - z.B. feinstaub-freiburg (der Name ist gleichzeitig die Anwendungs ID und muss daher einmalig sein, deshalb nicht feinstaub-freiburg, weil die gibt es schon!)
 * Description - irgend eine Beschreibung
 * Handler registration - einfach so lassen (ttn-handler-eu)
 
 Dann unten rechts **"add application"** drücken.
 Wenn es funktioniert kommst du auf eine neue Seite.
+
+(Wenn du in Freiburg bist, dann kanns du alles bis hier überspringen und direkt zu **Sensor hinzufügen***)
 
 ### Sensor hinzufügen
 Im Tab **"Devices"** auf **"register devices"** klicken.
