@@ -73,10 +73,10 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
 
 
 # TTN Registrierung
+Für das Feinstaubsensorbasteln wurde bereits eine gemeinsame Anwendung erstellt, damit du sie verwenden kannst, mußt du in dieser als Collaborater eingetragen sein. Wenn du das noch nicht bist, sender bitte eine Email mit deinem Account Namen von The Things Network an sbamueller@gmail.com, er trägt dich dann in die Freiburger Feinstaub Application ein. Wenn du nicht in Freiburg wohnst, dann Frage deine lokale TTN Community, um App Collaborator zu werden. Mit dem klicken auf diesen Link kommst du direkt in die Freiburger Application, wenn di sie nicht siehst, bist du nicht als Collaborator eingetragen. [https://console.thethingsnetwork.org/applications/feinstaub-freiburg](https://console.thethingsnetwork.org/applications/feinstaub-freiburg).
+
 Gehe auf [https://www.thethingsnetwork.org/](https://www.thethingsnetwork.org/) und melde dich dort an. 
 Klick dann oben rechts auf das Feld mit **"Hi NAME"** und wähle das Menü **"Console"**.
-
-Für das Feinstaubsensorbasteln wurde bereits eine gemeinsame Anwendung erstellt. Frage die lokale TTN Community, um App Collaborator zu werden in [https://console.thethingsnetwork.org/applications/feinstaub-freiburg](https://console.thethingsnetwork.org/applications/feinstaub-freiburg).
 
 Natürlich kannst du auch eine eigene Anwendung erstellen und darin deine Sensoren verwalten. Beachte, dass du dann auch die Weiterleitung der Daten vom Backend des TTN Servers an den Luftdaten.info Server selber organisieren musst. Dazu existiert bereits ein NodeRED Flow im GitHub, den du auf deinem eigenen Server laufen lassen kannst.
 
