@@ -100,7 +100,8 @@ Wenn es funktioniert kommst du auf eine neue Seite.
 (Wenn du in Freiburg bist, dann kanns du alles bis hier überspringen und direkt zu **Sensor hinzufügen***)
 
 ### Sensor hinzufügen
-Im Tab **"Devices"** auf **"register devices"** klicken.
+Du siehst bei **"Applications"** eine Application **"feinstaub-freiburg"**, klicke darauf und gehe zum Reiter **"Devices"**.
+Im Reiter **"Devices"** auf **"register devices"** klicken.
 
 ![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
 
