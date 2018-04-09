@@ -100,18 +100,20 @@ Wenn es funktioniert kommst du auf eine neue Seite.
 (Wenn du in Freiburg bist, dann kanns du alles bis hier überspringen und direkt zu **Sensor hinzufügen***)
 
 ### Sensor hinzufügen
-Du siehst bei **"Applications"** eine Application **"feinstaub-freiburg"**, klicke darauf und gehe zum Reiter **"Devices"**.
+Du siehst bei **"Applications"** eine Application **"feinstaub-freiburg"** (oder halt anders, wenn du eine eigene Application nutzt), klicke darauf und gehe zum Reiter **"Devices"**.
 Im Reiter **"Devices"** auf **"register devices"** klicken.
 
 ![Devices](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_devices.jpg)
 
 Klicke auf ![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_register_device.jpg) und gebe die folgenden Gerätedaten ein:
-* Device ID - Deine Geräte ID (ohne Abstände), z.B. "feinstaubsensor-hans-muster"
+* Device ID - Deine Geräte ID (ohne Abstände und alles klein), z.B. "feinstaubsensor-hans-muster"
 * Device EUI - Falls du die Device EUI kennst, kannst du sie hier eingeben. Für das Feinstaubsensorbasteln erzeugen wir diese hier zufällig und hinterlegen sie später in der Anwendung, die auf den Lolin32 drauf kommt. Klicke also auf den Button
 ![Generate Key](https://github.com/iot-basel/ttn-basel-feinstaub/blob/master/wiki/TTN_random.jpg)
 , damit TTN für dich die Device EUI generiert.
 * App Key - kannst du überspringen (wird automatisch generiert)
 * App EUI - kannst du überspringen (wird automatisch generiert)
+
+(Diese AppEUI und AppKey am besten auf deinem PC speichern, etwa in Textdatei, wir brauchen sie gleich)
 
 => Klicke nun auf "Register"
 
