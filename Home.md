@@ -72,7 +72,11 @@ Unsere Anleitung bezieht sich auf den WeMos Lolin32 (ESP32 based board). Der Mik
 
 
 # TTN Registrierung
-Für das Feinstaubsensorbasteln wurde bereits eine gemeinsame Anwendung erstellt, damit du sie verwenden kannst, mußt du in dieser als Collaborater eingetragen sein. Wenn du diese noch nicht siehst, sende bitte eine Email mit deinem Account Namen von The Things Network an sbamueller@gmail.com, er trägt dich dann in die Freiburger Feinstaub Application ein. Wenn du nicht in Freiburg wohnst, dann Frage deine lokale TTN Community, um App Collaborator zu werden. Mit dem Klicken auf diesen Link kommst du direkt in die Freiburger Application, wenn du sie nicht siehst, bist du nicht als Collaborator eingetragen. [https://console.thethingsnetwork.org/applications/feinstaub-freiburg](https://console.thethingsnetwork.org/applications/feinstaub-freiburg).
+Für das Lora-Feinstaubsensorbasteln wurde bereits eine gemeinsame Anwendung erstellt, damit du sie verwenden kannst, mußt du in dieser als Collaborater eingetragen sein. Wenn du diese noch nicht siehst, sende bitte eine Email mit deinem Account Namen von The Things Network an sbamueller@gmail.com, er trägt dich dann in die Freiburger Feinstaub Application ein. 
+
+Wenn du nicht in Freiburg wohnst, dann Frage deine lokale TTN Community, um App Collaborator zu werden. Mit dem Klicken auf diesen Link kommst du direkt in die Freiburger Application, wenn du sie nicht siehst, bist du nicht als Collaborator eingetragen. [https://console.thethingsnetwork.org/applications/feinstaub-freiburg](https://console.thethingsnetwork.org/applications/feinstaub-freiburg).
+
+In diesem Fall kannst du alles bis **Sensor hinzufügen*** überspringen.
 
 (Gehe auf [https://www.thethingsnetwork.org/](https://www.thethingsnetwork.org/) und melde dich dort an. 
 Klick dann oben rechts auf das Feld mit **"Hi NAME"** und wähle das Menü **"Console"**.)
@@ -81,6 +85,7 @@ Natürlich kannst du auch eine eigene Anwendung erstellen und darin deine Sensor
 
 ### Applikation hinzufügen (optional)
 Wenn du in Freiburg bist, brauchst du das nicht, dann gehe direkt zu *Sensor hinzufügen*.
+
 Gehe dann auf "Applications".
 
 ![https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg](https://raw.githubusercontent.com/iot-basel/ttn-basel-feinstaub/master/wiki/TTN-applications.jpg)
