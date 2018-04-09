@@ -76,15 +76,13 @@ Für das Lora-Feinstaubsensorbasteln wurde bereits eine gemeinsame Anwendung ers
 
 Wenn du nicht in Freiburg wohnst, dann Frage deine lokale TTN Community, um App Collaborator zu werden. Mit dem Klicken auf diesen Link kommst du direkt in die Freiburger Application, wenn du sie nicht siehst, bist du nicht als Collaborator eingetragen. [https://console.thethingsnetwork.org/applications/feinstaub-freiburg](https://console.thethingsnetwork.org/applications/feinstaub-freiburg).
 
-In diesem Fall kannst du alles bis **Sensor hinzufügen*** überspringen.
-
-(Gehe auf [https://www.thethingsnetwork.org/](https://www.thethingsnetwork.org/) und melde dich dort an. 
-Klick dann oben rechts auf das Feld mit **"Hi NAME"** und wähle das Menü **"Console"**.)
+In diesem Fall kannst du alles bis zur Überschrift **Sensor hinzufügen*** überspringen.
 
 Natürlich kannst du auch eine eigene Anwendung erstellen und darin deine Sensoren verwalten. Beachte, dass du dann auch die Weiterleitung der Daten vom Backend des TTN Servers an den Luftdaten.info Server selber organisieren musst. Dazu existiert bereits ein NodeRED Flow im GitHub, den du auf deinem eigenen Server laufen lassen kannst.
 
-### Applikation hinzufügen (optional)
-Wenn du in Freiburg bist, brauchst du das nicht, dann gehe direkt zu *Sensor hinzufügen*.
+### Applikation hinzufügen (optional, nur wenn du nicht die Feinstaub-freiburg Anwendungen nutzen willst/kanst)
+
+**Wenn du in Freiburg bist, brauchst du das nicht, dann gehe direkt zu *Sensor hinzufügen*.**
 
 Gehe dann auf "Applications".
 
