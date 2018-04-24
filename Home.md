@@ -119,9 +119,9 @@ Klicke auf ![Register Device](https://github.com/iot-basel/ttn-basel-feinstaub/b
 
 ### Schlüssel kopieren
 Nun benötigen wir die folgenden Schlüssel, um mittels Over The Air Activation (OTAA) später mit dem TTN Netzwerk kommunizieren zu können:
-* Device EUI
-* Application EUI
-* App Key
+* Device EUI - diese rüberkopieren im Format lsb. Auf den <> Knopf klicken bis die Daten als { 0x00, 0x53... angezeigt werden, dann Knopf mit den Pfeilen drücken bis lsb angezeigt wird
+* Application EUI - diese rüberkopieren im Format lsb. Auf den <> Knopf klicken bis die Daten als { 0x00, 0x53... angezeigt werden, dann Knopf mit den Pfeilen drücken bis lsb angezeigt wird
+* App Key - diese im Format msb rüberkopieren. Auf den <> Knopf klicken, die Daten werden sofort als msb angezeigt.
 Diese Schlüssel müssen im Quellcode an der entsprechenden Stelle eingefügt werden (siehe weiter unten).
 
 
